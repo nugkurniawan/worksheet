@@ -7,6 +7,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | Folder | Seri | Status |
 |---|---|---|
 | [tka-sd-2027](tka-sd-2027/) | Latihan Model TKA SD 2027 (10 lembar: 6 numerasi, 4 literasi, 100 soal) | Siap |
+| [tka-smp-2027](tka-smp-2027/) | Latihan Model TKA SMP/MTs 2027 (10 lembar: 6 matematika, 4 bahasa Indonesia, 100 soal, kelas 9) | Siap |
 | [calistung-tk](calistung-tk/) | Calistung TK (10 lembar baca, tulis, hitung) | Siap |
 | [calistung-tk-2](calistung-tk-2/) | Calistung TK Seri 2 (10 lembar lanjutan, usia 5-6 tahun) | Siap |
 | [ramadan-sd](ramadan-sd/) | Kegiatan Ramadan SD (10 lembar, kelas 1-6) | Siap |
