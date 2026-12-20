@@ -12,6 +12,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [ramadan-tk](ramadan-tk/) | Ramadan TK/PAUD (10 lembar, usia 4-6 tahun) | Siap |
 | [aksara-jawa](aksara-jawa/) | Aksara Jawa (10 lembar nglegena dan sandhangan, kelas 3-5 SD) | Siap |
 | [koding-unplugged](koding-unplugged/) | Koding Tanpa Komputer (10 lembar berpikir komputasional, kelas 5-6 SD) | Siap |
+| [siap-masuk-sd](siap-masuk-sd/) | Siap Masuk SD (10 lembar kesiapan sekolah, TK B usia 5-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
