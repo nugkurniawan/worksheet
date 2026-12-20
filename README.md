@@ -18,6 +18,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [siap-masuk-sd](siap-masuk-sd/) | Siap Masuk SD (10 lembar kesiapan sekolah, TK B usia 5-6 tahun) | Siap |
 | [hijaiyah-tk](hijaiyah-tk/) | Huruf Hijaiyah TK/TPQ (10 lembar mengenal, menebalkan, dan membaca fathah, usia 4-7 tahun) | Siap |
 | [perkalian-pembagian](perkalian-pembagian/) | Perkalian dan Pembagian SD (10 lembar konsep, tabel, bersusun, soal cerita, kelas 2-3) | Siap |
+| [membaca-pemahaman](membaca-pemahaman/) | Membaca Pemahaman Kelas 1-2 SD (10 lembar teks pendek bergambar dan pertanyaan: cerita, teks informasi, tabel, fabel, prosedur) | Siap |
 
 ## Isi tiap folder seri
 
