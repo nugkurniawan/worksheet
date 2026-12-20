@@ -14,6 +14,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [ramadan-sd](ramadan-sd/) | Kegiatan Ramadan SD (10 lembar, kelas 1-6) | Siap |
 | [ramadan-tk](ramadan-tk/) | Ramadan TK/PAUD (10 lembar, usia 4-6 tahun) | Siap |
 | [aksara-jawa](aksara-jawa/) | Aksara Jawa (10 lembar nglegena dan sandhangan, kelas 3-5 SD) | Siap |
+| [aksara-jawa-2](aksara-jawa-2/) | Aksara Jawa 2 (10 lembar sandhangan panyigeg, pasangan, sandhangan wyanjana, dan kalimat, kelas 5-6 SD) | Siap |
 | [koding-unplugged](koding-unplugged/) | Koding Tanpa Komputer (10 lembar berpikir komputasional, kelas 5-6 SD) | Siap |
 | [siap-masuk-sd](siap-masuk-sd/) | Siap Masuk SD (10 lembar kesiapan sekolah, TK B usia 5-6 tahun) | Siap |
 | [hijaiyah-tk](hijaiyah-tk/) | Huruf Hijaiyah TK/TPQ (10 lembar mengenal, menebalkan, dan membaca fathah, usia 4-7 tahun) | Siap |
