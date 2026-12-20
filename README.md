@@ -16,6 +16,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [koding-unplugged](koding-unplugged/) | Koding Tanpa Komputer (10 lembar berpikir komputasional, kelas 5-6 SD) | Siap |
 | [siap-masuk-sd](siap-masuk-sd/) | Siap Masuk SD (10 lembar kesiapan sekolah, TK B usia 5-6 tahun) | Siap |
 | [hijaiyah-tk](hijaiyah-tk/) | Huruf Hijaiyah TK/TPQ (10 lembar mengenal, menebalkan, dan membaca fathah, usia 4-7 tahun) | Siap |
+| [perkalian-pembagian](perkalian-pembagian/) | Perkalian dan Pembagian SD (10 lembar konsep, tabel, bersusun, soal cerita, kelas 2-3) | Siap |
 
 ## Isi tiap folder seri
 
