@@ -20,6 +20,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [hijaiyah-tk](hijaiyah-tk/) | Huruf Hijaiyah TK/TPQ (10 lembar mengenal, menebalkan, dan membaca fathah, usia 4-7 tahun) | Siap |
 | [perkalian-pembagian](perkalian-pembagian/) | Perkalian dan Pembagian SD (10 lembar konsep, tabel, bersusun, soal cerita, kelas 2-3) | Siap |
 | [membaca-pemahaman](membaca-pemahaman/) | Membaca Pemahaman Kelas 1-2 SD (10 lembar teks pendek bergambar dan pertanyaan: cerita, teks informasi, tabel, fabel, prosedur) | Siap |
+| [bahasa-inggris-sd](bahasa-inggris-sd/) | Kosakata Bahasa Inggris SD (10 lembar bergambar: salam, angka 1-20, warna, buah dan sayur, hewan, tubuh, keluarga, pakaian, sekolah, rumah, kelas 1-3) | Siap |
 
 ## Isi tiap folder seri
 
