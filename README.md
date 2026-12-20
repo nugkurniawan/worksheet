@@ -1,0 +1,17 @@
+# Worksheet deswara.id
+
+Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya folder sendiri.
+
+## Daftar seri
+
+| Folder | Seri | Status |
+|---|---|---|
+| [tka-sd-2027](tka-sd-2027/) | Latihan Model TKA SD 2027 (10 lembar: 6 numerasi, 4 literasi, 100 soal) | Siap |
+| [calistung-tk](calistung-tk/) | Calistung TK | Sedang dibuat |
+
+## Isi tiap folder seri
+
+- `pdf/` : PDF gabungan (lembar lengkap, kunci dan pembahasan, lembar pantau nilai)
+- `per-lembar/` : satu PDF untuk tiap lembar
+- `pratinjau/` : gambar PNG tiap halaman, untuk ditampilkan di web atau media sosial
+- `sumber/` : skrip Python pembuat PDF
