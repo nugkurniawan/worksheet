@@ -25,6 +25,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [bahasa-inggris-sd](bahasa-inggris-sd/) | Kosakata Bahasa Inggris SD (10 lembar bergambar: salam, angka 1-20, warna, buah dan sayur, hewan, tubuh, keluarga, pakaian, sekolah, rumah, kelas 1-3) | Siap |
 | [pecahan](pecahan/) | Pecahan SD (10 lembar: mengenal pecahan, garis bilangan, senilai, membandingkan, mengurutkan, menjumlah dan mengurang, pecahan campuran, soal cerita, kelas 3-5) | Siap |
 | [jam-dan-uang](jam-dan-uang/) | Jam dan Uang SD (10 lembar: jam tepat, setengah, seperempat, jam digital, lama waktu, uang logam dan kertas, kembalian, bermain jual beli, kelas 1-2) | Siap |
+| [unggah-ungguh-jawa](unggah-ungguh-jawa/) | Unggah-ungguh Basa Jawa (10 lembar: tingkatan ngoko dan krama, tembung krama inggil dan krama andhap, ngowahi ukara, pacelathon, tata krama, kelas 4-6 SD) | Siap |
 
 ## Isi tiap folder seri
 
