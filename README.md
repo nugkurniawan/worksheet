@@ -30,6 +30,11 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [tegak-bersambung](tegak-bersambung/) | Menulis Tegak Bersambung SD (10 lembar: garis dan lengkung, huruf kecil, huruf kapital, suku kata, kata, nama hari, pantun, kelas 1-3) | Siap |
 | [bangun-datar-ruang](bangun-datar-ruang/) | Bangun Datar dan Bangun Ruang SD (10 lembar: nama bangun, sisi dan titik sudut, tangram, simetri, keliling, luas, bangun ruang, jaring-jaring kubus, soal cerita, kelas 2-4) | Siap |
 | [membaca-pemahaman-2](membaca-pemahaman-2/) | Membaca Pemahaman 2 Kelas 3-4 SD (10 lembar dua halaman: cerita, fabel, informasi, pengumuman, prosedur, biografi, berita, diagram batang, surat, eksplanasi) | Siap |
+| [kpk-fpb](kpk-fpb/) | KPK dan FPB SD (10 lembar: kelipatan, faktor, bilangan prima, pohon faktor, KPK, FPB, dan soal cerita, kelas 4-6) | Siap |
+| [pengukuran-sd](pengukuran-sd/) | Pengukuran SD (10 lembar: klip dan jengkal, penggaris, timbangan, gelas ukur, tangga satuan, dan soal cerita, kelas 2-3) | Siap |
+| [sains-sd](sains-sd/) | Percobaan Sains Sederhana SD (10 lembar: tenggelam-terapung, larut, magnet, bayangan, wujud benda, tumbuhan, rantai makanan, gaya, dan bunyi, kelas 3-5) | Siap |
+| [menulis-kalimat](menulis-kalimat/) | Menulis Kalimat dan Karangan SD (10 lembar: huruf kapital, tanda baca, kata hubung, paragraf, dan karangan pendek, kelas 2-4) | Siap |
+| [pancasila-sd](pancasila-sd/) | Pendidikan Pancasila SD (10 lembar: lambang dan bunyi Pancasila, sikap tiap sila, aturan, hak dan kewajiban, dan cinta tanah air, kelas 1-3) | Siap |
 
 ## Isi tiap folder seri
 
