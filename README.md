@@ -26,6 +26,10 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [pecahan](pecahan/) | Pecahan SD (10 lembar: mengenal pecahan, garis bilangan, senilai, membandingkan, mengurutkan, menjumlah dan mengurang, pecahan campuran, soal cerita, kelas 3-5) | Siap |
 | [jam-dan-uang](jam-dan-uang/) | Jam dan Uang SD (10 lembar: jam tepat, setengah, seperempat, jam digital, lama waktu, uang logam dan kertas, kembalian, bermain jual beli, kelas 1-2) | Siap |
 | [unggah-ungguh-jawa](unggah-ungguh-jawa/) | Unggah-ungguh Basa Jawa (10 lembar: tingkatan ngoko dan krama, tembung krama inggil dan krama andhap, ngowahi ukara, pacelathon, tata krama, kelas 4-6 SD) | Siap |
+| [tambah-kurang-sd](tambah-kurang-sd/) | Penjumlahan dan Pengurangan SD (10 lembar: gambar, garis bilangan, pasangan 10, puluhan dan satuan, bersusun, meminjam, soal cerita, teka-teki, kelas 1-2) | Siap |
+| [tegak-bersambung](tegak-bersambung/) | Menulis Tegak Bersambung SD (10 lembar: garis dan lengkung, huruf kecil, huruf kapital, suku kata, kata, nama hari, pantun, kelas 1-3) | Siap |
+| [bangun-datar-ruang](bangun-datar-ruang/) | Bangun Datar dan Bangun Ruang SD (10 lembar: nama bangun, sisi dan titik sudut, tangram, simetri, keliling, luas, bangun ruang, jaring-jaring kubus, soal cerita, kelas 2-4) | Siap |
+| [membaca-pemahaman-2](membaca-pemahaman-2/) | Membaca Pemahaman 2 Kelas 3-4 SD (10 lembar dua halaman: cerita, fabel, informasi, pengumuman, prosedur, biografi, berita, diagram batang, surat, eksplanasi) | Siap |
 
 ## Isi tiap folder seri
 
