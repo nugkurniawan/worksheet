@@ -280,7 +280,7 @@ def build_all(out, SHEETS, name, fname, cover):
     pages = [cover] + [lambda c, s=s: build_sheet(c, s) for s in SHEETS] + [lambda c: build_kunci(c, SHEETS, key_text)]
     make(os.path.join(out, fname + '-lengkap.pdf'), pages, name + ' - deswara.id')
     for s in SHEETS:
-        slug = s['code'] + '-' + s['title'].replace(' ', '-').replace(',', '')
+        slug = s['code'] + '-' + ''.join(ch for ch in s['title'].replace(' ', '-') if ch not in ',<>:"/\\|?*')  # tanpa karakter terlarang nama file Windows
         make(os.path.join(out, 'per-lembar', slug + '.pdf'), [lambda c, s=s: build_sheet(c, s)], s['title'] + ' - ' + name + ' - deswara.id')
     make(os.path.join(out, 'Kunci-dan-Panduan.pdf'), [lambda c: build_kunci(c, SHEETS, key_text)], 'Kunci dan Panduan - ' + name + ' - deswara.id')
     print('ok')
