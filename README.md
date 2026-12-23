@@ -50,6 +50,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [hewan-habitat](hewan-habitat/) | Hewan dan Tempat Hidupnya IPAS (10 lembar: hewan peliharaan, ternak, dan liar, ciri tubuh, cara bergerak, makanan hewan, habitat darat dan air, hewan dan lingkungannya, bertelur atau melahirkan dan daur hidup, hewan langka Indonesia, proyek mengamati hewan, teka-teki, kelas 2-4) | Siap |
 | [doa-harian](doa-harian/) | Doa Harian dan Adab Anak (10 lembar: doa sebelum dan sesudah makan, sebelum tidur dan bangun tidur, keluar rumah, sebelum belajar, untuk ayah dan ibu, kamar mandi, cocokkan doa, catatan kebiasaan baik, dengan Arab berharakat, latin, arti, kartu hafalan doa, TK sampai kelas 2) | Siap |
 | [mewarnai-tk](mewarnai-tk/) | Mewarnai TK/PAUD (10 lembar hitam putih bergaris tebal: kucing, buah dan sayur, bus sekolah, tas dan pensil, rumah, kupu-kupu sesuai angka, pelangi sesuai huruf a i u e o, burung hantu simetri, hewan laut, kebun bunga, usia 4-6 tahun) | Siap |
+| [mewarnai-huruf](mewarnai-huruf/) | Huruf dan Gambar A-Z (10 lembar mewarnai: 26 huruf dengan gambar, huruf berongga untuk diwarnai, huruf titik-titik untuk ditebalkan, huruf awal nama, latihan huruf awal, usia 4-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
