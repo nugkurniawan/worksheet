@@ -35,6 +35,9 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [sains-sd](sains-sd/) | Percobaan Sains Sederhana SD (10 lembar: tenggelam-terapung, larut, magnet, bayangan, wujud benda, tumbuhan, rantai makanan, gaya, dan bunyi, kelas 3-5) | Siap |
 | [menulis-kalimat](menulis-kalimat/) | Menulis Kalimat dan Karangan SD (10 lembar: huruf kapital, tanda baca, kata hubung, paragraf, dan karangan pendek, kelas 2-4) | Siap |
 | [pancasila-sd](pancasila-sd/) | Pendidikan Pancasila SD (10 lembar: lambang dan bunyi Pancasila, sikap tiap sila, aturan, hak dan kewajiban, dan cinta tanah air, kelas 1-3) | Siap |
+| [kalender-sd](kalender-sd/) | Hari, Bulan, dan Kalender SD (10 lembar: nama hari, kemarin dan besok, jadwal, nama bulan, banyak hari dalam sebulan, membaca kalender 2027, tanggal penting, menghitung hari, soal cerita, kelas 1-2) | Siap |
+| [bagian-tumbuhan](bagian-tumbuhan/) | Bagian Tumbuhan dan Fungsinya IPAS (10 lembar: bagian tumbuhan, akar, batang, daun dan tulang daun, fotosintesis, bunga, buah dan biji, bagian yang dimakan, pengamatan, uji pemahaman, kelas 3-4) | Siap |
+| [diagram-batang](diagram-batang/) | Diagram Batang dan Tabel SD (10 lembar: turus, tabel, piktogram, membaca dan membuat diagram batang, skala, diagram mendatar, survei, soal cerita, kelas 4-5) | Siap |
 
 ## Isi tiap folder seri
 
