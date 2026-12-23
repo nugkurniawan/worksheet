@@ -42,6 +42,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [volume-kubus-balok](volume-kubus-balok/) | Volume Kubus dan Balok SD (10 lembar: kubus satuan, lapisan, rumus volume balok dan kubus, ukuran yang hilang, satuan volume dan liter, membandingkan, bangun gabungan, proyek mengukur, soal cerita, kelas 5-6) | Siap |
 | [kecepatan-jarak-waktu](kecepatan-jarak-waktu/) | Kecepatan, Jarak, dan Waktu SD (10 lembar: satuan waktu dan lama perjalanan, kilometer, kecepatan, menghitung jarak dan waktu, pola jarak-waktu, jadwal kereta, proyek, soal cerita, kelas 5-6) | Siap |
 | [motorik-halus](motorik-halus/) | Motorik Halus TK/PAUD (10 lembar: menjiplak garis dan bentuk, tali kusut, labirin, gunting rumbai dan spiral, sambung titik 1-20, sobek dan tempel, usia 4-6 tahun) | Siap |
+| [mengenal-emosi](mengenal-emosi/) | Mengenal Emosi (10 lembar: nama perasaan, lengkapi wajah, cermin, penyebab dan tanda di tubuh, saat marah, napas tenang, peduli teman, kartu tebak perasaan, TK sampai kelas 1) | Siap |
 
 ## Isi tiap folder seri
 
