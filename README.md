@@ -46,6 +46,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [nilai-tempat](nilai-tempat/) | Nilai Tempat sampai Ribuan (10 lembar: puluhan, ratusan, ribuan dengan gambar balok, bentuk panjang, membaca dan menulis bilangan, membandingkan, lompat 10-100-1.000, uang dan teka-teki, kelas 2-3) | Siap |
 | [soal-cerita](soal-cerita/) | Soal Cerita Matematika (10 lembar: langkah menjawab, penjumlahan, pengurangan, perkalian, pembagian, pilih operasi, dua langkah, model batang, campuran dan uang, kelas 3-4) | Siap |
 | [bahasa-inggris-sd-2](bahasa-inggris-sd-2/) | Bahasa Inggris SD Kelas 4-6 (10 lembar: numbers 21-100, days and months, jam, daily routine, jobs, places in town, kata depan tempat, weather, hobbies, teks bacaan, lanjutan seri kelas 1-3) | Siap |
+| [sudut](sudut/) | Sudut dan Jenis Sudut (10 lembar: titik dan kaki sudut, siku-siku dengan pojok kertas, lancip, siku-siku, tumpul, sudut jarum jam, satuan derajat, membaca busur, mengukur dan menggambar sudut, sudut pada segitiga dan segi empat, soal cerita, kelas 4-5) | Siap |
 
 ## Isi tiap folder seri
 
