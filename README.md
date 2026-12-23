@@ -38,6 +38,9 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [kalender-sd](kalender-sd/) | Hari, Bulan, dan Kalender SD (10 lembar: nama hari, kemarin dan besok, jadwal, nama bulan, banyak hari dalam sebulan, membaca kalender 2027, tanggal penting, menghitung hari, soal cerita, kelas 1-2) | Siap |
 | [bagian-tumbuhan](bagian-tumbuhan/) | Bagian Tumbuhan dan Fungsinya IPAS (10 lembar: bagian tumbuhan, akar, batang, daun dan tulang daun, fotosintesis, bunga, buah dan biji, bagian yang dimakan, pengamatan, uji pemahaman, kelas 3-4) | Siap |
 | [diagram-batang](diagram-batang/) | Diagram Batang dan Tabel SD (10 lembar: turus, tabel, piktogram, membaca dan membuat diagram batang, skala, diagram mendatar, survei, soal cerita, kelas 4-5) | Siap |
+| [desimal-persen](desimal-persen/) | Desimal dan Persen SD (10 lembar: persepuluhan, perseratusan, nilai tempat, garis bilangan, membandingkan, pecahan ke desimal, menjumlah dan mengurang desimal, persen, pecahan-desimal-persen, soal cerita diskon, kelas 5-6) | Siap |
+| [volume-kubus-balok](volume-kubus-balok/) | Volume Kubus dan Balok SD (10 lembar: kubus satuan, lapisan, rumus volume balok dan kubus, ukuran yang hilang, satuan volume dan liter, membandingkan, bangun gabungan, proyek mengukur, soal cerita, kelas 5-6) | Siap |
+| [kecepatan-jarak-waktu](kecepatan-jarak-waktu/) | Kecepatan, Jarak, dan Waktu SD (10 lembar: satuan waktu dan lama perjalanan, kilometer, kecepatan, menghitung jarak dan waktu, pola jarak-waktu, jadwal kereta, proyek, soal cerita, kelas 5-6) | Siap |
 
 ## Isi tiap folder seri
 
