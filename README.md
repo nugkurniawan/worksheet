@@ -44,6 +44,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [motorik-halus](motorik-halus/) | Motorik Halus TK/PAUD (10 lembar: menjiplak garis dan bentuk, tali kusut, labirin, gunting rumbai dan spiral, sambung titik 1-20, sobek dan tempel, usia 4-6 tahun) | Siap |
 | [mengenal-emosi](mengenal-emosi/) | Mengenal Emosi (10 lembar: nama perasaan, lengkapi wajah, cermin, penyebab dan tanda di tubuh, saat marah, napas tenang, peduli teman, kartu tebak perasaan, TK sampai kelas 1) | Siap |
 | [nilai-tempat](nilai-tempat/) | Nilai Tempat sampai Ribuan (10 lembar: puluhan, ratusan, ribuan dengan gambar balok, bentuk panjang, membaca dan menulis bilangan, membandingkan, lompat 10-100-1.000, uang dan teka-teki, kelas 2-3) | Siap |
+| [soal-cerita](soal-cerita/) | Soal Cerita Matematika (10 lembar: langkah menjawab, penjumlahan, pengurangan, perkalian, pembagian, pilih operasi, dua langkah, model batang, campuran dan uang, kelas 3-4) | Siap |
 
 ## Isi tiap folder seri
 
