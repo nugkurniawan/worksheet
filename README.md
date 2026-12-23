@@ -48,6 +48,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [bahasa-inggris-sd-2](bahasa-inggris-sd-2/) | Bahasa Inggris SD Kelas 4-6 (10 lembar: numbers 21-100, days and months, jam, daily routine, jobs, places in town, kata depan tempat, weather, hobbies, teks bacaan, lanjutan seri kelas 1-3) | Siap |
 | [sudut](sudut/) | Sudut dan Jenis Sudut (10 lembar: titik dan kaki sudut, siku-siku dengan pojok kertas, lancip, siku-siku, tumpul, sudut jarum jam, satuan derajat, membaca busur, mengukur dan menggambar sudut, sudut pada segitiga dan segi empat, soal cerita, kelas 4-5) | Siap |
 | [hewan-habitat](hewan-habitat/) | Hewan dan Tempat Hidupnya IPAS (10 lembar: hewan peliharaan, ternak, dan liar, ciri tubuh, cara bergerak, makanan hewan, habitat darat dan air, hewan dan lingkungannya, bertelur atau melahirkan dan daur hidup, hewan langka Indonesia, proyek mengamati hewan, teka-teki, kelas 2-4) | Siap |
+| [doa-harian](doa-harian/) | Doa Harian dan Adab Anak (10 lembar: doa sebelum dan sesudah makan, sebelum tidur dan bangun tidur, keluar rumah, sebelum belajar, untuk ayah dan ibu, kamar mandi, cocokkan doa, catatan kebiasaan baik, dengan Arab berharakat, latin, arti, kartu hafalan doa, TK sampai kelas 2) | Siap |
 
 ## Isi tiap folder seri
 
