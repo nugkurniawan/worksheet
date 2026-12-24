@@ -55,6 +55,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [mewarnai-gunting-tempel](mewarnai-gunting-tempel/) | Warnai, Gunting, Tempel (10 lembar kerajinan: mahkota raja dan mahkota bunga, topeng kucing, singa, kelinci, beruang, boneka jari hewan ternak, keluarga, dan kebun binatang, jam tangan kertas, usia 4-6 tahun) | Siap |
 | [mewarnai-cari-benda](mewarnai-cari-benda/) | Cari dan Warnai (10 lembar gambar ramai dengan lima benda tersembunyi: taman, kamar, dapur, kebun sayur, pantai, bawah laut, hutan, kelas, langit malam, pasar, dengan kunci letak benda, usia 4-6 tahun) | Siap |
 | [mewarnai-indonesiaku](mewarnai-indonesiaku/) | Indonesiaku (10 lembar mewarnai budaya: pakaian adat Jawa Tengah, Bali, Minangkabau, rumah adat joglo, rumah gadang, honai, tongkonan, alat musik angklung, kendang, sasando, tifa, makanan tumpeng, sate, rendang, pempek, bendera Merah Putih, dengan nama, asal daerah, dan kata untuk ditebalkan, usia 4-6 tahun) | Siap |
+| [mewarnai-cita-cita](mewarnai-cita-cita/) | Cita-citaku (10 lembar mewarnai pekerjaan: dokter, guru, petani, polisi, pemadam kebakaran, pilot, koki, nelayan, astronaut, dengan kalimat pendek dan nama pekerjaan untuk ditebalkan, ditambah lembar menggambar cita-cita sendiri, usia 4-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
