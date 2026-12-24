@@ -52,6 +52,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [mewarnai-tk](mewarnai-tk/) | Mewarnai TK/PAUD (10 lembar hitam putih bergaris tebal: kucing, buah dan sayur, bus sekolah, tas dan pensil, rumah, kupu-kupu sesuai angka, pelangi sesuai huruf a i u e o, burung hantu simetri, hewan laut, kebun bunga, usia 4-6 tahun) | Siap |
 | [mewarnai-huruf](mewarnai-huruf/) | Huruf dan Gambar A-Z (10 lembar mewarnai: 26 huruf dengan gambar, huruf berongga untuk diwarnai, huruf titik-titik untuk ditebalkan, huruf awal nama, latihan huruf awal, usia 4-6 tahun) | Siap |
 | [mewarnai-hitung](mewarnai-hitung/) | Hitung lalu Warnai (10 lembar: warnai sebanyak angka, hitung lalu tulis angkanya, tebalkan angka 1-10, buah, kolam, langit, taman, ulang tahun, kandang, laut, mainan, pasar, latihan campuran, usia 4-6 tahun) | Siap |
+| [mewarnai-gunting-tempel](mewarnai-gunting-tempel/) | Warnai, Gunting, Tempel (10 lembar kerajinan: mahkota raja dan mahkota bunga, topeng kucing, singa, kelinci, beruang, boneka jari hewan ternak, keluarga, dan kebun binatang, jam tangan kertas, usia 4-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
