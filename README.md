@@ -53,6 +53,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [mewarnai-huruf](mewarnai-huruf/) | Huruf dan Gambar A-Z (10 lembar mewarnai: 26 huruf dengan gambar, huruf berongga untuk diwarnai, huruf titik-titik untuk ditebalkan, huruf awal nama, latihan huruf awal, usia 4-6 tahun) | Siap |
 | [mewarnai-hitung](mewarnai-hitung/) | Hitung lalu Warnai (10 lembar: warnai sebanyak angka, hitung lalu tulis angkanya, tebalkan angka 1-10, buah, kolam, langit, taman, ulang tahun, kandang, laut, mainan, pasar, latihan campuran, usia 4-6 tahun) | Siap |
 | [mewarnai-gunting-tempel](mewarnai-gunting-tempel/) | Warnai, Gunting, Tempel (10 lembar kerajinan: mahkota raja dan mahkota bunga, topeng kucing, singa, kelinci, beruang, boneka jari hewan ternak, keluarga, dan kebun binatang, jam tangan kertas, usia 4-6 tahun) | Siap |
+| [mewarnai-cari-benda](mewarnai-cari-benda/) | Cari dan Warnai (10 lembar gambar ramai dengan lima benda tersembunyi: taman, kamar, dapur, kebun sayur, pantai, bawah laut, hutan, kelas, langit malam, pasar, dengan kunci letak benda, usia 4-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
