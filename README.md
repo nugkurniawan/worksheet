@@ -54,6 +54,7 @@ Kumpulan worksheet gratis untuk halaman deswara.id/worksheet. Setiap seri punya 
 | [mewarnai-hitung](mewarnai-hitung/) | Hitung lalu Warnai (10 lembar: warnai sebanyak angka, hitung lalu tulis angkanya, tebalkan angka 1-10, buah, kolam, langit, taman, ulang tahun, kandang, laut, mainan, pasar, latihan campuran, usia 4-6 tahun) | Siap |
 | [mewarnai-gunting-tempel](mewarnai-gunting-tempel/) | Warnai, Gunting, Tempel (10 lembar kerajinan: mahkota raja dan mahkota bunga, topeng kucing, singa, kelinci, beruang, boneka jari hewan ternak, keluarga, dan kebun binatang, jam tangan kertas, usia 4-6 tahun) | Siap |
 | [mewarnai-cari-benda](mewarnai-cari-benda/) | Cari dan Warnai (10 lembar gambar ramai dengan lima benda tersembunyi: taman, kamar, dapur, kebun sayur, pantai, bawah laut, hutan, kelas, langit malam, pasar, dengan kunci letak benda, usia 4-6 tahun) | Siap |
+| [mewarnai-indonesiaku](mewarnai-indonesiaku/) | Indonesiaku (10 lembar mewarnai budaya: pakaian adat Jawa Tengah, Bali, Minangkabau, rumah adat joglo, rumah gadang, honai, tongkonan, alat musik angklung, kendang, sasando, tifa, makanan tumpeng, sate, rendang, pempek, bendera Merah Putih, dengan nama, asal daerah, dan kata untuk ditebalkan, usia 4-6 tahun) | Siap |
 
 ## Isi tiap folder seri
 
